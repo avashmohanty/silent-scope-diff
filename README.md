@@ -4,8 +4,6 @@ Measure scope growth that never went through a change request.
 
 ![Stacked horizontal bars for three epics showing baseline scope plus added items, re-estimates and reopened work, labelled with Scope Drift Index values 0.420, 0.175 and 0.000.](assets/sample_output.png)
 
-![Social card for silent-scope-diff: scope drift bars per epic with the measured result that planted drift of 0.42 was recovered exactly.](assets/linkedin_card.png)
-
 ## Problem
 - Scope rarely arrives as a formal change request. It arrives as bumped estimates, reopened items and tickets added after commitment.
 - A burn-up chart shows progress against a target that may have moved. Nobody can show a sponsor by how much.
