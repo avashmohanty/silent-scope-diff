@@ -1,0 +1,6 @@
+{
+  "note": "Planted ground truth for the synthetic sample events (baseline 2026-02-02, as-of 2026-04-13, bots ignored).",
+  "sdi": {"Checkout Revamp": 0.42, "Reporting Module": 0.0, "Mobile Onboarding": 0.175},
+  "portfolio_sdi": 0.2042,
+  "sdi_if_bot_not_ignored": {"Checkout Revamp": 0.44}
+}
